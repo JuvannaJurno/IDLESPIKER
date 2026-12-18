@@ -1,9 +1,5 @@
 # Idle Spiker — Görünüm ve davranış rehberi
 
-### 19 Aralık 2026 — Yılbaşı uygulama ve menü logoları
-
-Telefon ana ekranı için baykuş amblemli yılbaşı ikonları ayrı 192/512/iOS PNG dosyaları olarak üretilir ve manifest ile iOS bağlantıları bu dosyalara gider. Kulüp menüsü ve açılış logosunda volleyball amblemine aynı tarzda küçük bir yılbaşı şapkası eklenmiş ayrı bir wordmark kullanılır; normal logolar korunur. Görsel kontrol: assets/app/icon-192-christmas.png ve assets/brand/idlespiker-cutout-christmas.png.
-
 ### 11 Kasım 2026 — Servis katmanı ve kurtarış sınırı
 
 Float hazırlığında sol kol ve kol forması gövdenin arkasındadır. Poz önbelleği servis hazırlığını ayrı tutar. Pancake yalnız 90–910 / 90–530 saha sınırları içindeki inişleri kurtarabilir ve servis/hücum hatasını geri çeviremez. Eksi Tempo hücum uçuşu 0,24 sn hedef süreyle, fiziksel yetişme alt sınırı korunarak gider. Yere iniş 0,55 sn olur. Legendary yavaş çekimi korunur.
